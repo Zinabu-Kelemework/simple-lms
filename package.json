@@ -1,0 +1,12 @@
+{
+  "name": "simple-lms",
+  "version": "1.0.0",
+  "description": "Lightweight Learning Platform App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
