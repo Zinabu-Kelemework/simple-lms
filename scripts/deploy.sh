@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-REGION="us-easwt-1"
+REGION="us-east-1"
 ACCOUNT_ID="329531723710"
 REPO_URI="$ACCOUNT_ID.dkr.ecr.$REGION.amazonaws.com/simple-lms"
 
