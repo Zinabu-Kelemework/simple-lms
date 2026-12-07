@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Simple LMS Platform</title>
   <style>
-    /* 1. Update your colors here: change primary to blue and introduce an accent for orange */
     :root { 
       --primary: #1e3a8a;       /* Deep professional blue */
       --accent: #f97316;        /* Vibrant orange */
@@ -16,12 +15,10 @@
       --success: #16a34a; 
     }
     
-    /* Fix the typo here (change '-' to '*') */
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     
     body { margin: 0; background: var(--bg); color: var(--text); }
     
-    /* 2. Style your header with the blue and orange theme */
     header { 
       background: linear-gradient(135deg, var(--primary), #3b82f6); 
       color: white; 
@@ -29,7 +26,7 @@
       display: flex; 
       justify-content: space-between; 
       align-items: center; 
-      border-bottom: 4px solid var(--accent); /* Orange accent strip */
+      border-bottom: 4px solid var(--accent); 
     }
     
     header h1 { margin: 0; font-size: 1.4rem; }
@@ -40,7 +37,6 @@
     .add-form { background: var(--card); padding: 1.25rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
     .add-form input { padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px; flex: 1; min-width: 180px; }
     
-    /* 3. Style buttons with the orange accent to create a striking contrast */
     button { 
       background: var(--accent); 
       color: white; 
@@ -53,8 +49,21 @@
     button:hover { opacity: 0.9; }
     
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem; }
-    .card { background: var(--card); border-radius: 8px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); display: flex; flex-direction: column; justify-content: space-between; border-top: 4px solid var(--primary); }
-    .card.done { border-top-color: var(--success); opacity: 0.88; }
+    .card { 
+      background: #fff7ed; 
+      border: 1px solid #ffedd5;
+      border-radius: 8px; 
+      padding: 1.25rem; 
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+      display: flex; 
+      flex-direction: column; 
+      justify-content: space-between; 
+      border-top: 4px solid var(--accent); 
+    }
+    .card.done { 
+      border-top-color: var(--success); 
+      opacity: 0.88; 
+    }
     .card h3 { margin: 0 0 0.4rem; }
     .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.75rem; }
     ul { padding-left: 1.2rem; margin: 0 0 1.25rem; font-size: 0.92rem; color: #334155; }
